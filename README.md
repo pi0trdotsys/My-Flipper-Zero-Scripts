@@ -13,8 +13,8 @@ A collection of my own scripts written for use with a Flipper Zero device.
 
 ## Features
 
-- `start_plus.py` — a small MicroPython app for the Flipper (uses the `flipperzero` module): shows a "MICROPYTHON ONLINE / Momentum firmware" screen and exits on the BACK button.
-- `sub_analyser.py` — an offline analyser for Flipper Zero `.sub` files (similar in spirit to `rtl_433 -A`), written for the Python standard library only:
+- `start_plus.py` - a small MicroPython app for the Flipper (uses the `flipperzero` module): shows a "MICROPYTHON ONLINE / Momentum firmware" screen and exits on the BACK button.
+- `sub_analyser.py` - an offline analyser for Flipper Zero `.sub` files (similar in spirit to `rtl_433 -A`), written for the Python standard library only:
   - parses RAW and parsed `.sub` files,
   - builds histograms of pulse and gap lengths and clusters them into short/long,
   - guesses the encoding (PWM / PPM / Manchester),
@@ -51,4 +51,4 @@ Stable / low activity
 
 ## License
 
-MIT — see [LICENSE](LICENSE).
+MIT - see [LICENSE](LICENSE).
