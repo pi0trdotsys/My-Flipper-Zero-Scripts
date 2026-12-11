@@ -1,0 +1,26 @@
+name: Bug report
+description: Something does not work as expected
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: textarea
+    attributes:
+      label: What happened?
+      description: What did you expect, and what happened instead?
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. ...
+        2. ...
+  - type: input
+    attributes:
+      label: Version or commit
+      description: Release tag or commit hash
+      placeholder: "e.g. main"
+  - type: textarea
+    attributes:
+      label: Logs or screenshots
+      description: Optional. Paste relevant output or drop an image.
