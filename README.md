@@ -69,7 +69,7 @@ The report is in Polish on a Polish system and in English on any other. `SUB_LAN
 
 ## Example result
 
-This is the end of it for the sample file with `--isolate` (long lines shortened):
+This is the end of the report for the sample file with `--isolate` (long lines shortened):
 
 ```text
 -- Signal isolation (--isolate) --
