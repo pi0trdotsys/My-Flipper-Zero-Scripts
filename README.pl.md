@@ -61,13 +61,15 @@ python3 sub_analyser.py "Manta CH1 (2).sub" --isolate
 | `--invert` | odwraca znaczenie bitów (długi = 0) |
 | `--no-color` | wypisuje bez kolorów ANSI |
 
+Raport jest po polsku na polskim systemie, a po angielsku na każdym innym. `SUB_LANG=pl` albo `SUB_LANG=en` ma pierwszeństwo.
+
 ### Uruchomienie aplikacji na Flipperze
 
 `start_plus.py` działa na samym Flipperze, w aplikacji, która uruchamia skrypty MicroPython i udostępnia moduł `flipperzero`. Skrypt powstał z myślą o oprogramowaniu Momentum.
 
 ## Przykładowy wynik
 
-Raport jest po polsku, bez polskich znaków. Tak wygląda jego koniec dla przykładowego pliku z opcją `--isolate` (długie wiersze są skrócone):
+Polski raport jest bez polskich znaków. Tak wygląda jego koniec dla przykładowego pliku z opcją `--isolate` (długie wiersze są skrócone):
 
 ```text
 -- Izolacja sygnalu (--isolate) --
@@ -93,7 +95,7 @@ pip3 install pytest
 python3 -m pytest -q
 ```
 
-Testy obejmują `sub_analyser.py`, a GitHub Actions uruchamia je przy każdym pull requeście. Opis na początku skryptu używa jego starej nazwy, `analiza_sub.py`.
+Testy obejmują `sub_analyser.py`, a GitHub Actions uruchamia je przy każdym pull requeście.
 
 ## Status projektu
 

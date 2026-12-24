@@ -18,7 +18,7 @@ You recorded an unknown radio signal with a Flipper Zero, for example from a wir
 
 ## Screenshots
 
-<img src="Manta+RAW.png" width="820" alt="Two histograms of the sample capture Manta CH1 on a logarithmic scale: pulse lengths with a clear peak at 461 microseconds, and gap lengths with peaks at 1019 and 2021 microseconds">
+<img src="Manta+RAW.en.png" width="820" alt="Two histograms of the sample capture Manta CH1 on a logarithmic scale: pulse lengths with a clear peak at 461 microseconds, and gap lengths with peaks at 1019 and 2021 microseconds">
 
 Lengths of pulses (top) and gaps (bottom) in the sample capture `Manta CH1 (2).sub`. The yellow band marks the strongest transmitter. Made with the options `--isolate --plot`.
 
@@ -61,22 +61,24 @@ python3 sub_analyser.py "Manta CH1 (2).sub" --isolate
 | `--invert` | reverses the meaning of the bits (long = 0) |
 | `--no-color` | prints without ANSI colors |
 
+The report is in Polish on a Polish system and in English on any other. `SUB_LANG=pl` or `SUB_LANG=en` overrides it.
+
 ### Run the app on the Flipper
 
 `start_plus.py` runs on the Flipper itself, in an app that runs MicroPython scripts and provides the `flipperzero` module. The script was written for the Momentum firmware.
 
 ## Example result
 
-The report is in Polish. This is the end of it for the sample file with `--isolate` (long lines shortened):
+This is the end of the report for the sample file with `--isolate` (long lines shortened):
 
 ```text
--- Izolacja sygnalu (--isolate) --
-  Blokada na dominujacym impulsie: ~461us (odrzucam impulsy o innej szerokosci = obce nadajniki)
-  Przerwy po izolacji: 387  |  klastry: 97us x44, 1005us x152, 1981us x170
-  Prog danych krotka/dluga: ~1039us
-  Ramek zdekodowanych: 1 | zgodnych: 1/1  (konwencja: dlugi=1)
+-- Signal isolation (--isolate) --
+  Locked on to the dominant pulse: ~461us (pulses of other widths are dropped = other transmitters)
+  Gaps after isolation: 387  |  groups: 97us x44, 1005us x152, 1981us x170
+  Short/long threshold: ~1039us
+  Frames decoded: 1 | matching: 1/1  (convention: long=1)
   BIN: 0000000010000000000000000000011010011000000100011011111100111101...
-  HEX: 00 80 00 06 98 11 BF 3D B4 C0 8D F9 ED A6 04 6F CF 6D 30 23 7E 7B...
+  HEX: 00 80 00 06 98 11 BF 3D B4 C0 8D F9 ED A6 04 6F CF 6D 30 23 7E 7...
 ```
 
 The script locked on to pulses of about 461 µs, ignored the other transmitters, and read a gap shorter than about 1039 µs as 0 and a longer one as 1. To be sure of a result, compare the HEX with the output of `rtl_433 -A` for the same sensor: the same bits from two receivers mean a correct reading.
@@ -93,7 +95,7 @@ pip3 install pytest
 python3 -m pytest -q
 ```
 
-The tests cover `sub_analyser.py`, and GitHub Actions runs them on every pull request. The description at the top of the script is in Polish and uses its old name, `analiza_sub.py`.
+The tests cover `sub_analyser.py`, and GitHub Actions runs them on every pull request.
 
 ## Project status
 
