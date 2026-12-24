@@ -252,4 +252,4 @@ def test_main_without_arguments_prints_usage_and_exits(monkeypatch, capsys):
     with pytest.raises(SystemExit) as exc:
         sa.main()
     assert exc.value.code == 1
-    assert "analiza_sub.py" in capsys.readouterr().out
+    assert "sub_analyser.py" in capsys.readouterr().out
